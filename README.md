@@ -86,5 +86,6 @@ This is compilation of research on implementing authentication in applications(C
 
 ## Useful Tools
 
+* [JWT Secret Key Generator](https://jwtsecretkeygenerator.org/) - Free browser-only generator for HS256/HS384/HS512 HMAC secrets; shows the RFC 7518 minimum length and outputs Hex, Base64 and Base64URL from the same random bytes.
 * [Encode or Decode JWTs](https://www.jsonwebtoken.io/)
 * [Learn JWT by reverse engineering](https://github.com/gitcommitshow/auth-jwt)
